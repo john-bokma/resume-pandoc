@@ -88,7 +88,7 @@ HTML, CSS, Search Engine Optimization (SEO).
 
 ## DELTA Fiber
 
-**January 2022 - present**; employed
+**January 2022 - November 2026**; employed
 
 Skills used:
 
@@ -112,6 +112,7 @@ Role overview:
     - Added DataDog tracing to various cron job scripts (Perl).
     - Wrote an article on `perlcritic` and how to install and use the
       `pre-commit` framework.
+    - Wrote a Perl programmer's SKILLS.md for GitHub Copilot (CLI).
 
 ## Peppels.net
 
